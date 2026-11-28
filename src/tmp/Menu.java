@@ -269,7 +269,7 @@ public class Menu extends MouseAdapter {
 					int rowWidthMod = 0;
 					if(i > Game.unlockedSkins.length / 2) { rowHeightMod = 1; rowWidthMod = 18; }
 					if(Game.playerSkin == i) {
-						Handler.addImageButton(new ImageButton("playerSkinOption" + i, player_skins.grabImageFast(i, 1), (Game.sWidth/2) + (i * 36) - 105 - ((Game.unlockedSkins.length/2) * 36 * rowHeightMod), 320 + (rowHeightMod * 36), 32, 32));
+						Handler.addImageButton(new ImageButton("playerSkinOption" + i, player_skins.grabImageFast(i, 1), (Game.sWidth/2) + (i * 36) - 105 - ((Game.unlockedSkins.length/2) * 36 * rowHeightMod) - rowWidthMod, 320 + (rowHeightMod * 36), 32, 32));
 					}
 					else if(Game.unlockedSkins[i - 1]) {
 						Handler.addImageButton(new ImageButton("playerSkinOption" + i, player_skins.grabImageFast(i, 14), (Game.sWidth/2) + (i * 36) - 105 - ((Game.unlockedSkins.length/2) * 36 * rowHeightMod) - rowWidthMod, 320 + (rowHeightMod * 36), 32, 32));
